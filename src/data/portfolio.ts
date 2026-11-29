@@ -100,7 +100,7 @@ export const personalInfo = {
   email: "hassanhashish33@gmail.com",
   phone: "+20 1008657745",
   linkedin: "https://linkedin.com/in/hassan-ibrahem-0b0ab32a5",
-  github: "https://github.com/hassanhashish33", // Update with actual GitHub
+  github: "https://github.com/Hashish001/", // Update with actual GitHub
   bio: `Highly motivated Data Scientist & Machine Learning Engineer and Computer Science graduate (Very Good with Honors).
 Specialized in developing and deploying end-to-end predictive systems, Deep Learning architectures, and Generative AI
 pipelines. Expert in engineering production-ready applications via FastAPI, containerizing scalable environments with
@@ -144,7 +144,7 @@ export const projects: Project[] = [
       '/assets/projects/srgan-results.png',
       '/assets/projects/srgan-gradio-demo.png',
     ],
-    githubUrl: 'https://github.com/hassanhashish33/srgan-super-resolution', // Update with actual URL
+    githubUrl: 'https://github.com/Hashish001//srgan-super-resolution', // Update with actual URL
     liveDemoUrl: '', // Add if deployed
     featured: true,
     tags: ['deep-learning', 'genai', 'cv', 'mlops'],
@@ -168,7 +168,7 @@ export const projects: Project[] = [
       '/assets/projects/medai-pipeline.png',
       '/assets/projects/medai-gradcam.png',
     ],
-    githubUrl: 'https://github.com/hassanhashish33/medai-medical-diagnosis', // Update with actual URL
+    githubUrl: 'https://github.com/Hashish001//medai-medical-diagnosis', // Update with actual URL
     liveDemoUrl: '',
     featured: true,
     tags: ['deep-learning', 'cv', 'mlops'],
@@ -194,7 +194,7 @@ export const projects: Project[] = [
       '/assets/projects/churn-metrics.png',
       '/assets/projects/churn-api-docs.png',
     ],
-    githubUrl: 'https://github.com/hassanhashish33/customer-churn-prediction', // Update with actual URL
+    githubUrl: 'https://github.com/Hashish001//customer-churn-prediction', // Update with actual URL
     liveDemoUrl: '',
     featured: true,
     tags: ['ml', 'mlops', 'deployment'],
@@ -407,7 +407,7 @@ export const contactLinks: ContactLink[] = [
   },
   {
     label: 'GitHub',
-    href: 'https://github.com/hassanhashish33',
+    href: 'https://github.com/Hashish001/',
     icon: 'github',
     type: 'github',
   },
