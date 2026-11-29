@@ -4,7 +4,7 @@ A modern, high-craft personal portfolio website for a Data Scientist & Machine L
 
 ## 🚀 Live Demo
 
-**[View Portfolio →](https://hassanhashish33.github.io/)** (after deployment)
+**[View Portfolio →](https://portifolio-ml-lilac.vercel.app/)** (after deployment)
 
 ## ✨ Features
 
@@ -306,4 +306,4 @@ MIT License - feel free to use as a template for your own portfolio!
 
 **Built with ❤️ by Hassan Ebrahim Hashish**
 
-[📧 Email](mailto:hassanhashish33@gmail.com) · [💼 LinkedIn](https://linkedin.com/in/hassan-ibrahem-0b0ab32a5) · [🐙 GitHub](https://github.com/hassanhashish33)
+[📧 Email](mailto:hassanhashish33@gmail.com) · [💼 LinkedIn](https://linkedin.com/in/hassan-ibrahem-0b0ab32a5) · [🐙 GitHub](https://github.com/Hashish001/)
