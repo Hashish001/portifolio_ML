@@ -355,8 +355,8 @@ export const education: Education[] = [
     institution: 'Benha National University',
     location: 'Egypt',
     graduationYear: '2026',
-    gpa: '3.36 / 4.0',
-    honors: 'Very Good with Honors',
+    gpa: '3.4 / 4.0',
+    honors: 'Very Good',
     description: [
       'Specialized in Artificial Intelligence and Machine Learning',
       'Core coursework: Deep Learning, NLP, Computer Vision, Data Mining, Algorithms',
